@@ -17,7 +17,7 @@ One file for each exam topic. Each file follows the objectives in the official e
 | 2 | LangChain for AI Agents | 5% | [02_langchain.md](02_langchain.md) |
 | 3 | Model Context Protocol (MCP) Fundamentals | 15% | [03_mcp.md](03_mcp.md) |
 | 4 | OpenAI Responses API and Agents SDK | 15% | [04_openai_responses_agents_sdk.md](04_openai_responses_agents_sdk.md) |
-| 5 | OCI Enterprise AI Agents | 25% | Not written yet |
+| 5 | OCI Enterprise AI Agents | 25% | [05_oci_enterprise_ai_agents.md](05_oci_enterprise_ai_agents.md) |
 | 6 | Agentic AI for Oracle AI Database | 25% | Not written yet |
 
 The percentages come from the course slide. The PDF does not show them.
