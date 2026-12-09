@@ -41,7 +41,7 @@ print()
 # You fill in later - write the wording once, reuse it many times.
 
 #prompt_template = a single plain text text string
-from langchain.prompts import PromptTemplate, ChatPromptTemplate
+from langchain_core.prompts import PromptTemplate, ChatPromptTemplate
 simple_template = PromptTemplate(
     input_variables=["topic"],
     template="Explain {topic} to a complete beginner in 2-3 seantences."
